@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Day</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            position: relative;
+            min-height: 100vh;
+            color: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #111827;
+            padding: 2rem;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url('https://i.pinimg.com/1200x/aa/a2/aa/aaa2aa982ecca124f40649935e4e6891.jpg');
+            background-size: cover;
+            background-position: center;
+            filter: blur(5px);
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 800px;
+            padding: 2rem;
+            border-radius: 0.75rem;
+            background-color: rgba(26, 26, 26, 0.7);
+            backdrop-filter: blur(10px);
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            flex-direction: column;
+            text-align: left;
+        }
+
+        @media (min-width: 640px) {
+            .container {
+                flex-direction: row;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+    <div class="container">
+        <div class="flex-shrink-0">
+            <img src="https://i.pinimg.com/1200x/aa/a2/aa/aaa2aa982ecca124f40649935e4e6891.jpg" alt="Christmas Day" class="w-full sm:w-64 h-auto rounded-lg">
+        </div>
+        <div class="flex-grow">
+            <h1 class="text-3xl font-bold mb-4">Christmas Day</h1>
+            <p class="mb-4 text-sm md:text-base leading-relaxed" style="font-family: 'Courier New', Courier, monospace;">
+                Christmas Day, celebrated on December 25th, is a major regular holiday in the Philippines. As one of the most important Christian holidays, it culminates the country's long and festive Christmas season, which often begins in September. The day commemorates the birth of Jesus Christ, and its celebration is a blend of religious devotion and cherished family traditions.
+
+                The day begins with the traditional "Simbang Gabi" or midnight Mass on Christmas Eve. On Christmas Day, families gather for a special feast called "Noche Buena," where they share food, exchange gifts, and enjoy each other's company. Children often visit their godparents and older relatives to perform the "mano" (a gesture of respect) and receive blessings and gifts. It is a day of joy, giving, and family togetherness.
+            </p>
+
+            <button onclick="window.location.href='2030.html'" class="px-6 py-3 bg-gray-700 hover:bg-gray-600 rounded-md text-sm md:text-base font-semibold transition-colors duration-200 ease-in-out">Back to Calendar</button>
+        </div>
+    </div>
+</body>
+</html>

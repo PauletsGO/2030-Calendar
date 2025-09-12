@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Day Of Valor</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            position: relative;
+            min-height: 100vh;
+            color: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #111827;
+            padding: 2rem;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url('https://i.pinimg.com/1200x/07/ef/e7/07efe79b67518d7389c48c5aae170cac.jpg');
+            background-size: cover;
+            background-position: center;
+            filter: blur(5px);
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 800px;
+            padding: 2rem;
+            border-radius: 0.75rem;
+            background-color: rgba(26, 26, 26, 0.7);
+            backdrop-filter: blur(10px);
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            flex-direction: column;
+            text-align: left;
+        }
+
+        @media (min-width: 640px) {
+            .container {
+                flex-direction: row;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+    <div class="container">
+        <div class="flex-shrink-0">
+            <img src="https://i.pinimg.com/1200x/07/ef/e7/07efe79b67518d7389c48c5aae170cac.jpg" alt="The Day Of Valor" class="w-full sm:w-64 h-auto rounded-lg">
+        </div>
+        <div class="flex-grow">
+            <h1 class="text-3xl font-bold mb-4">The Day Of Valor</h1>
+            <p class="mb-4 text-sm md:text-base leading-relaxed" style="font-family: 'Courier New', Courier, monospace;">
+                Araw ng Kagitingan, or the "Day of Valor," is a regular holiday in the Philippines observed on April 9th. It commemorates the bravery and sacrifice of the Filipino and American soldiers who fought in World War II during the Battle of Bataan. This day is a reminder of their heroic defense against the Japanese invasion in 1942, despite being outnumbered and undersupplied.
+
+                The day's highlight is the annual observance at Mount Samat National Shrine in Pilar, Bataan. The shrine, with its towering cross, serves as a poignant memorial to the fallen soldiers. It's a day of remembrance, reflection, and honoring the courage of those who defended the nation's freedom.
+            </p>
+
+            <button onclick="window.location.href='2030.html'" class="px-6 py-3 bg-gray-700 hover:bg-gray-600 rounded-md text-sm md:text-base font-semibold transition-colors duration-200 ease-in-out">Back to Calendar</button>
+        </div>
+    </div>
+</body>
+</html>

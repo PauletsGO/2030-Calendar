@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Good Friday</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            position: relative;
+            min-height: 100vh;
+            color: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #111827;
+            padding: 2rem;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url('https://i.pinimg.com/736x/b9/2b/60/b92b601322a21a724529e525ed2e77d9.jpg');
+            background-size: cover;
+            background-position: center;
+            filter: blur(5px);
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 800px;
+            padding: 2rem;
+            border-radius: 0.75rem;
+            background-color: rgba(26, 26, 26, 0.7);
+            backdrop-filter: blur(10px);
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            flex-direction: column;
+            text-align: left;
+        }
+
+        @media (min-width: 640px) {
+            .container {
+                flex-direction: row;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+    <div class="container">
+        <div class="flex-shrink-0">
+            <img src="https://i.pinimg.com/736x/b9/2b/60/b92b601322a21a724529e525ed2e77d9.jpg" alt="Good Friday" class="w-full sm:w-64 h-auto rounded-lg">
+        </div>
+        <div class="flex-grow">
+            <h1 class="text-3xl font-bold mb-4">Good Friday</h1>
+            <p class="mb-4 text-sm md:text-base leading-relaxed" style="font-family: 'Courier New', Courier, monospace;">
+                Good Friday is one of the most solemn and significant religious holidays in the Philippines. It commemorates the crucifixion and death of Jesus Christ. As a regular holiday, it's a day of deep reverence, and many Filipinos observe it with fasting and abstinence from meat.
+
+                Traditions on this day often include the "Siete Palabras" (Seven Last Words) and various street processions that re-enact the Passion of Christ. Some devout individuals participate in penitential rites, such as flagellation and carrying crosses, as an act of penance for their sins. The day is marked by quiet reflection, with a focus on prayer and penance as the community mourns Christ's sacrifice.
+            </p>
+
+            <button onclick="window.location.href='2030.html'" class="px-6 py-3 bg-gray-700 hover:bg-gray-600 rounded-md text-sm md:text-base font-semibold transition-colors duration-200 ease-in-out">Back to Calendar</button>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Labor Day</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            position: relative;
+            min-height: 100vh;
+            color: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #111827;
+            padding: 2rem;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url('https://i.pinimg.com/736x/3f/a2/0a/3fa20af5f89782097dc7ca280c0af701.jpg');
+            background-size: cover;
+            background-position: center;
+            filter: blur(5px);
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 800px;
+            padding: 2rem;
+            border-radius: 0.75rem;
+            background-color: rgba(26, 26, 26, 0.7);
+            backdrop-filter: blur(10px);
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            flex-direction: column;
+            text-align: left;
+        }
+
+        @media (min-width: 640px) {
+            .container {
+                flex-direction: row;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+    <div class="container">
+        <div class="flex-shrink-0">
+            <img src="https://i.pinimg.com/736x/3f/a2/0a/3fa20af5f89782097dc7ca280c0af701.jpg" alt="Labor Day" class="w-full sm:w-64 h-auto rounded-lg">
+        </div>
+        <div class="flex-grow">
+            <h1 class="text-3xl font-bold mb-4">Labor Day</h1>
+            <p class="mb-4 text-sm md:text-base leading-relaxed" style="font-family: 'Courier New', Courier, monospace;">
+                Labor Day, or "Araw ng Paggawa," is a regular holiday in the Philippines celebrated on May 1st. It honors the contributions of Filipino workers to the country's development and recognizes their hard work and dedication. This day also serves as a time for workers' rights advocates to hold rallies and demonstrations to call for better working conditions, fair wages, and job security.
+
+                The celebration is marked by both government-led programs and labor union marches. Many companies give their employees a day off, and families often spend the day together. It's a day to reflect on the importance of workers and to support their ongoing fight for a dignified and just life.
+            </p>
+
+            <button onclick="window.location.href='2030.html'" class="px-6 py-3 bg-gray-700 hover:bg-gray-600 rounded-md text-sm md:text-base font-semibold transition-colors duration-200 ease-in-out">Back to Calendar</button>
+        </div>
+    </div>
+</body>
+</html>

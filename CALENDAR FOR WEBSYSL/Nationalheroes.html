@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>National Heroes Day</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            position: relative;
+            min-height: 100vh;
+            color: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #111827;
+            padding: 2rem;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url('https://i.pinimg.com/736x/66/39/1f/66391f639b4efba160e080b7d5c029b0.jpg');
+            background-size: cover;
+            background-position: center;
+            filter: blur(5px);
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 800px;
+            padding: 2rem;
+            border-radius: 0.75rem;
+            background-color: rgba(26, 26, 26, 0.7);
+            backdrop-filter: blur(10px);
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            flex-direction: column;
+            text-align: left;
+        }
+
+        @media (min-width: 640px) {
+            .container {
+                flex-direction: row;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+    <div class="container">
+        <div class="flex-shrink-0">
+            <img src="https://i.pinimg.com/736x/66/39/1f/66391f639b4efba160e080b7d5c029b0.jpg" alt="National Heroes Day" class="w-full sm:w-64 h-auto rounded-lg">
+        </div>
+        <div class="flex-grow">
+            <h1 class="text-3xl font-bold mb-4">National Heroes Day</h1>
+            <p class="mb-4 text-sm md:text-base leading-relaxed" style="font-family: 'Courier New', Courier, monospace;">
+                National Heroes Day, or "Araw ng mga Bayani," is a regular holiday in the Philippines celebrated on the last Monday of August. It honors all Filipino heroes who have contributed to the country's freedom and independence. Unlike other holidays that honor a specific person, this day is a tribute to all heroes, both known and unknown, from the past and present.
+
+                The celebration is marked by solemn ceremonies and tributes, where government officials and citizens lay wreaths at monuments and memorials dedicated to the heroes. It is a day of national pride and unity, serving as a reminder of the courage and sacrifice that shaped the nation's identity.
+            </p>
+
+            <button onclick="window.location.href='2030.html'" class="px-6 py-3 bg-gray-700 hover:bg-gray-600 rounded-md text-sm md:text-base font-semibold transition-colors duration-200 ease-in-out">Back to Calendar</button>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>New Year's Day</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            position: relative;
+            min-height: 100vh;
+            color: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #111827;
+            padding: 2rem; /* Add padding to prevent content from touching edges on small screens */
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url('https://nationaltoday.com/wp-content/uploads/2020/12/New-Years-Eve-1-1.jpg');
+            background-size: cover;
+            background-position: center;
+            filter: blur(5px);
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 800px;
+            padding: 2rem;
+            border-radius: 0.75rem;
+            background-color: rgba(26, 26, 26, 0.7);
+            backdrop-filter: blur(10px);
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            flex-direction: column;
+            text-align: left;
+        }
+
+        @media (min-width: 640px) {
+            .container {
+                flex-direction: row;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+    <div class="container">
+        <div class="flex-shrink-0">
+            <img src="https://nationaltoday.com/wp-content/uploads/2020/12/New-Years-Eve-1-1.jpg" alt="New Year's Day" class="w-full sm:w-64 h-auto rounded-lg">
+        </div>
+        <div class="flex-grow">
+            <h1 class="text-3xl font-bold mb-4">New Year's Day</h1>
+            <p class="mb-4 text-sm md:text-base leading-relaxed" style="font-family: 'Courier New', Courier, monospace;">
+                In the Philippines, New Year's Day, or "Araw ng Bagong Taon," is a regular holiday celebrated on January 1st. It marks the start of the new year according to the Gregorian calendar. The celebrations often begin on New Year's Eve (December 31st) and continue through the first day of the new year.
+
+                Families and friends gather to welcome the new year with festive traditions. Filipinos often prepare a feast, known as "Media Noche," which includes various round fruits believed to bring good fortune and prosperity for the coming year. Other common practices include wearing clothes with polka dots, jumping high at midnight, and making loud noises with firecrackers and horns to drive away bad spirits.
+
+                The day itself is typically a time for rest and spending time with loved ones. It's a day for looking forward to new beginnings, setting resolutions, and reflecting on the past year.
+            </p>
+
+            <button onclick="window.location.href='2030.html'" class="px-6 py-3 bg-gray-700 hover:bg-gray-600 rounded-md text-sm md:text-base font-semibold transition-colors duration-200 ease-in-out">Back to Calendar</button>
+        </div>
+    </div>
+</body>
+</html>

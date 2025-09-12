@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feast Of Sacrifice</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            position: relative;
+            min-height: 100vh;
+            color: #e0e0e0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #111827;
+            padding: 2rem;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background-image: url('https://as2.ftcdn.net/v2/jpg/06/04/07/97/1000_F_604079756_g7TfyIoE34e5NaJEVQqKMe50SahIQV9j.jpg');
+            background-size: cover;
+            background-position: center;
+            filter: blur(5px);
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 800px;
+            padding: 2rem;
+            border-radius: 0.75rem;
+            background-color: rgba(26, 26, 26, 0.7);
+            backdrop-filter: blur(10px);
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            flex-direction: column;
+            text-align: left;
+        }
+
+        @media (min-width: 640px) {
+            .container {
+                flex-direction: row;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-900 text-gray-200">
+    <div class="container">
+        <div class="flex-shrink-0">
+            <img src="https://as2.ftcdn.net/v2/jpg/06/04/07/97/1000_F_604079756_g7TfyIoE34e5NaJEVQqKMe50SahIQV9j.jpg" alt="Feast Of Sacrifice" class="w-full sm:w-64 h-auto rounded-lg">
+        </div>
+        <div class="flex-grow">
+            <h1 class="text-3xl font-bold mb-4">Eid al-Adha (Feast of the Sacrifice)</h1>
+            <p class="mb-4 text-sm md:text-base leading-relaxed" style="font-family: 'Courier New', Courier, monospace;">
+                Eid al-Adha, also known as the Feast of the Sacrifice, is a major religious holiday for Muslims around the world, including in the Philippines. It is a regular holiday in the country, though its date is based on the lunar calendar and can vary each year. The day commemorates the willingness of Ibrahim (Abraham) to sacrifice his son as an act of obedience to God's command.
+
+                The celebration is marked by prayer, giving to the poor, and the symbolic sacrifice of an animal. This is followed by a feast where the meat is shared among family, friends, and the less fortunate. It is a day of deep spiritual reflection and community, emphasizing the values of devotion, charity, and compassion.
+            </p>
+
+            <button onclick="window.location.href='2030.html'" class="px-6 py-3 bg-gray-700 hover:bg-gray-600 rounded-md text-sm md:text-base font-semibold transition-colors duration-200 ease-in-out">Back to Calendar</button>
+        </div>
+    </div>
+</body>
+</html>
